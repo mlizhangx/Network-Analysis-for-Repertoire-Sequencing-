@@ -95,7 +95,7 @@ exclusiveNodeStats(
 }
   \item{authority_score}{
     Logical. Whether to compute the authority score using
-    \code{\link[igraph:authority_score]{authority_score()}}.
+    \code{\link[igraph:hits_scores]{hits_scores()}}.
 }
   \item{coreness}{
     Logical. Whether to compute network coreness using
