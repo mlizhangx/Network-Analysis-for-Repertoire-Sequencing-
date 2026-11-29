@@ -105,7 +105,7 @@ exclusiveNodeStats(
 - authority_score:
 
   Logical. Whether to compute the authority score using
-  [`authority_score()`](https://r.igraph.org/reference/hub_score.html).
+  [`hits_scores()`](https://r.igraph.org/reference/hits_scores.html).
 
 - coreness:
 
