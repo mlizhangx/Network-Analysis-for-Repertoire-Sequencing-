@@ -4,7 +4,7 @@
   Compute Node-Level Network Properties
 }
 \description{
-  \if{html}{\figure{lifecycle-deprecated.svg}{options: width="35\%"}}
+  \if{html}{\figure{lifecycle-deprecated.svg}{options: alt="[Deprecated]"}}
 
   Given the node metadata and \code{\link[igraph]{igraph}} for a network,
   computes a specified set of network properties for the network nodes.

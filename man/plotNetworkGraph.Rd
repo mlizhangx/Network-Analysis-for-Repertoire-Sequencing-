@@ -4,7 +4,7 @@
   Plot the Graph of an Immune Repertoire Network
 }
 \description{
-  \if{html}{\figure{lifecycle-deprecated.svg}{options: width="35\%"}}
+  \if{html}{\figure{lifecycle-deprecated.svg}{options: alt="[Deprecated]"}}
 
   Given the \code{\link[igraph]{igraph}} of an immune repertoire network,
   generates a plot of the network graph according to the user specifications.

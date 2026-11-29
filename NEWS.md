@@ -1,8 +1,14 @@
 # NAIR Current Development Version
 
-## Breaking Changes
 
-* `buildRepSeqNetwork()` now removes data rows with `NA` count values (with a warning) prior to network building when count data is specified via the `count_cols` parameter. This is a reversion to behavior that existed prior to the initial release version 1.0.0. 
+## Minor Changes and Bug Fixes
+
+* `buildRepSeqNetwork()` now removes data rows with `NA` count values (with a warning) prior to network building when count data is specified via the `count_cols` parameter. 
+* `filterInputData()` parameter `count_col` is no longer deprecated; when provided, data rows with `NA` count values are removed with a warning.
+* Instances of the `lifecycle-deprecated` button image displayed in documentation files when viewed in html format have had their width fixed.
+
+
+# NAIR 1.0.4
 
 ## New Features
 
@@ -13,14 +19,7 @@
     * Default algorithms for computing graph adjacency matrices
     * Computation of cluster properties
     * Argument check for function parameters that accept an adjacency matrix
-
-## Minor Changes and Bug Fixes
-
-* `filterInputData()` parameter `count_col` is no longer deprecated; when provided, data rows with `NA` count values are removed with a warning.
-
-
-
-# NAIR 1.0.4
+    
 
 ## Minor Changes and Bug Fixes
 
