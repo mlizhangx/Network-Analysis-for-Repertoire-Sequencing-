@@ -36,14 +36,15 @@ generateAdjacencyMatrix <- function(
     msg("Computing network edges based on a max ", dist_type, " distance of ",
         dist_cutoff, "...", newline = FALSE
     )
-    if (method == "pattern") {
-      out <- RPatternJoin::similarityJoin(
-        seqs, dist_cutoff, "Levenshtein", "partition_pattern",
-        drop_deg_one = drop_isolated_nodes,
-        special_chars = FALSE,
-        output_format = "adj_matrix"
-      )
-    } else if (method == "sort") {
+    # if (method == "pattern") {
+    #   out <- RPatternJoin::similarityJoin(
+    #     seqs, dist_cutoff, "Levenshtein", "partition_pattern",
+    #     drop_deg_one = drop_isolated_nodes,
+    #     special_chars = FALSE,
+    #     output_format = "adj_matrix"
+    #   )
+    # } else if (method == "sort") {
+    if (method == "sort") {
       out <- .sortAdjacencyMatSparse(seqs, dist_cutoff, "L",
                                      drop_isolated_nodes, tmpfile
       )
@@ -57,14 +58,15 @@ generateAdjacencyMatrix <- function(
     msg("Computing network edges based on a max ", dist_type, " distance of ",
         dist_cutoff, "...", newline = FALSE
     )
-    if (method == "pattern") {
-      out <- RPatternJoin::similarityJoin(
-        seqs, dist_cutoff, "Hamming", "partition_pattern",
-        drop_deg_one = drop_isolated_nodes,
-        special_chars = FALSE,
-        output_format = "adj_matrix"
-      )
-    } else if (method == "sort") {
+    # if (method == "pattern") {
+    #   out <- RPatternJoin::similarityJoin(
+    #     seqs, dist_cutoff, "Hamming", "partition_pattern",
+    #     drop_deg_one = drop_isolated_nodes,
+    #     special_chars = FALSE,
+    #     output_format = "adj_matrix"
+    #   )
+    # } else if (method == "sort") {
+    if (method == "sort") {
       out <- .sortAdjacencyMatSparse(seqs, dist_cutoff, "H",
                                      drop_isolated_nodes, tmpfile
       )
@@ -81,7 +83,8 @@ generateAdjacencyMatrix <- function(
   if (num_nodes == 0) {
     warning("No edges exist using the specified distance cutoff")
   } else {
-    if (drop_isolated_nodes && method != "pattern") {
+    # if (drop_isolated_nodes && method != "pattern") {
+    if (drop_isolated_nodes) {
       msg("Network contains ", num_nodes,
           " nodes (after removing isolated nodes)."
       )
@@ -890,7 +893,7 @@ getClusterStats <- function(
 }
 
 .calc_clustersnodes_components <- function(
-  data, out, adjacency_matrix, cluster_id_col
+    data, out, adjacency_matrix, cluster_id_col
 ) {
   cluster_id2node_ids <- split(
     seq_along(data[[cluster_id_col]]),
@@ -912,7 +915,7 @@ getClusterStats <- function(
 }
 
 .calc_seq_w_max_count <- function(
-  clusters_nodes, out, clusters_counts, data, seq_col
+    clusters_nodes, out, clusters_counts, data, seq_col
 ) {
   vapply(
     seq_along(clusters_nodes),
@@ -984,7 +987,7 @@ getClusterStats <- function(
 }
 
 .calc_seq_stats <- function(
-  data, seq_col, clusters_nodes, clusters_degrees
+    data, seq_col, clusters_nodes, clusters_degrees
 ) {
   seq_lens <- nchar(data[[seq_col]])
   clusters_seq_lens <- lapply(clusters_nodes, function(nodes) seq_lens[nodes])
@@ -1004,13 +1007,13 @@ getClusterStats <- function(
 }
 
 .computeClusterStats <- function(
-  data,
-  adjacency_matrix,
-  cluster_id_col,
-  degree_col,
-  seq_col = NULL,
-  count_col = NULL,
-  verbose = FALSE
+    data,
+    adjacency_matrix,
+    cluster_id_col,
+    degree_col,
+    seq_col = NULL,
+    count_col = NULL,
+    verbose = FALSE
 ) {
   msg <- .makemsg(verbose)
   out <- as.data.frame(table(data[[cluster_id_col]]))

@@ -229,19 +229,20 @@
 }
 
 .matchMethod <- function(x, cutoff) {
-  if (cutoff == 0) {
-    return("pattern")
-  }
-  if (pmatch(x, "pattern", 0)) {
-    if (!any(cutoff == c(0, 1, 2))) {
-      warning(
-        "pattern algorithm only supports 'dist_cutoff' values of 0, 1 and 2.",
-        "Defaulting to ", dQuote("default")
-      )
-      return("default")
-    }
-    return("pattern")
-  } else if (pmatch(x, "sort", 0)) {
+  # if (cutoff == 0) {
+  #   return("pattern")
+  # }
+  # if (pmatch(x, "pattern", 0)) {
+  #   if (!any(cutoff == c(0, 1, 2))) {
+  #     warning(
+  #       "pattern algorithm only supports 'dist_cutoff' values of 0, 1 and 2.",
+  #       "Defaulting to ", dQuote("default")
+  #     )
+  #     return("default")
+  #   }
+  #   return("pattern")
+  # } else if (pmatch(x, "sort", 0)) {
+  if (pmatch(x, "sort", 0)) {
     if (!any(cutoff == c(1))) {
       warning(
         "sort algorithm only supports 'dist_cutoff' value 1.",
@@ -266,7 +267,8 @@
 }
 
 .checkMethod <- function(x, cutoff, default = "default") {
-  if (!.isString(x) || !pmatch(x, c("default", "pattern", "sort"), nomatch = 0)) {
+  # if (!.isString(x) || !pmatch(x, c("default", "pattern", "sort"), nomatch = 0)) {
+  if (!.isString(x) || !pmatch(x, c("default", "sort"), nomatch = 0)) {
     warning(
       "value for ", sQuote(deparse(substitute(x))), " is invalid. ",
       "Defaulting to ", deparse(substitute(default))

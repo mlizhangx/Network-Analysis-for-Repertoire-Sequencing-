@@ -425,14 +425,20 @@ test_that("levDistBounded works as expected", {
 
 test_that("generateAdjacencyMatrix behaves as expected", {
   methodCutoffLim <- function(method, cutoff) {
-    if ((method == "sort" & cutoff != 1) ||
-        (method == "pattern" & cutoff > 2)) {
+    if (
+      # (method == "sort" & cutoff != 1) || (method == "pattern" & cutoff > 2)
+      (method == "sort" & cutoff != 1)
+    ) {
       return("default")
     } else {
       return(method)
     }
   }
-  for (method in c("default", "pattern", "sort")) {
+  for (method in c(
+    "default",
+    # "pattern",
+    "sort"
+  )) {
     cloneSeq <- c("A", "AA", "AB", "BB")
     cloneSeqB <- c("A", "AA", "ACCC", "AB", "BB")
     expect_warning(
