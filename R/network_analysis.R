@@ -151,7 +151,7 @@ generateNetworkGraph <- function(adjacency_matrix) {
   igraph <- igraph::graph_from_adjacency_matrix(adjacency_matrix,
                                                 weighted = TRUE
   )
-  igraph <- igraph::as.undirected(
+  igraph <- igraph::as_undirected(
     igraph::simplify(igraph, remove.multiple = T, remove.loops = T)
   )
   igraph
@@ -357,7 +357,7 @@ addNodeStats <- function(
   }
   if (stats_to_include[["authority_score"]]) {
     net$node_data$authority_score <-
-      igraph::authority_score(net$igraph, weights = NA)$vector
+      igraph::hits_scores(net$igraph, weights = NA)$authority
   }
   if (stats_to_include[["coreness"]]) {
     net$node_data$coreness <- igraph::coreness(net$igraph, mode = "all")
@@ -436,7 +436,7 @@ addNodeNetworkStats <- function(
       igraph::centr_betw(net, directed = T, normalized = T)$res
   }
   if (stats_to_include[["authority_score"]]) {
-    data$authority_score <- igraph::authority_score(net, weights = NA)$vector
+    data$authority_score <- igraph::hits_scores(net, weights = NA)$authority
   }
   if (stats_to_include[["coreness"]]) {
     data$coreness <- igraph::coreness(net, mode = "all")
@@ -884,7 +884,7 @@ getClusterStats <- function(
 }
 
 .calc_clustersnodes_components <- function(
-  data, out, adjacency_matrix, cluster_id_col
+    data, out, adjacency_matrix, cluster_id_col
 ) {
   cluster_id2node_ids <- split(
     seq_along(data[[cluster_id_col]]),
@@ -906,7 +906,7 @@ getClusterStats <- function(
 }
 
 .calc_seq_w_max_count <- function(
-  clusters_nodes, out, clusters_counts, data, seq_col
+    clusters_nodes, out, clusters_counts, data, seq_col
 ) {
   vapply(
     seq_along(clusters_nodes),
@@ -978,7 +978,7 @@ getClusterStats <- function(
 }
 
 .calc_seq_stats <- function(
-  data, seq_col, clusters_nodes, clusters_degrees
+    data, seq_col, clusters_nodes, clusters_degrees
 ) {
   seq_lens <- nchar(data[[seq_col]])
   clusters_seq_lens <- lapply(clusters_nodes, function(nodes) seq_lens[nodes])
@@ -998,13 +998,13 @@ getClusterStats <- function(
 }
 
 .computeClusterStats <- function(
-  data,
-  adjacency_matrix,
-  cluster_id_col,
-  degree_col,
-  seq_col = NULL,
-  count_col = NULL,
-  verbose = FALSE
+    data,
+    adjacency_matrix,
+    cluster_id_col,
+    degree_col,
+    seq_col = NULL,
+    count_col = NULL,
+    verbose = FALSE
 ) {
   msg <- .makemsg(verbose)
   out <- as.data.frame(table(data[[cluster_id_col]]))

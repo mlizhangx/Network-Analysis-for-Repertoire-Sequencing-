@@ -6,6 +6,8 @@
 * `buildRepSeqNetwork()` now removes data rows with `NA` count values (with a warning) prior to network building when count data is specified via the `count_cols` parameter. 
 * `filterInputData()` parameter `count_col` is no longer deprecated; when provided, data rows with `NA` count values are removed with a warning.
 * Instances of the `lifecycle-deprecated` button image displayed in documentation files when viewed in html format have had their width fixed.
+* Network graphs are now generated using `igraph::as_undirected()` instead of the deprecated `igraph::as.undirected()`.
+* When computing node-level network properties, authority scores are now computed using `igraph::hits_scores()` as `igraph::authority_score()` is deprecated.
 
 
 # NAIR 1.0.4
