@@ -119,6 +119,7 @@ NAIR: Network Analysis of Immune Repertoire. \emph{Frontiers in Immunology}, vol
     Brian Neal (\email{Brian.Neal@ucsf.edu})
 }
 \examples{
+\donttest{
 set.seed(42)
 toy_data <- simulateToyData()
 
@@ -161,5 +162,6 @@ file.remove(
     )
   )
 )
+}
 }
 }
