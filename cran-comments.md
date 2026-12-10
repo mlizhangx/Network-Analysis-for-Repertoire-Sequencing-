@@ -36,11 +36,11 @@ There was 1 NOTE:
       
   
   Maintainer email address has been changed to a stable address. The maintainer
-  has not changed, but sending confirmation from the previous email address 
+  has not changed, but sending confirmation from the previous address 
   Brian.Neal@ucsf.edu is not possible as the email account has been deactivated.
   
   
   
-## Downstream dendencies
+## Downstream dependencies
 
-No downstream dependencies, as this is technically a new submission.
+None.
