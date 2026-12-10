@@ -148,6 +148,7 @@ Brian Neal (<Brian.Neal@ucsf.edu>)
 ## Examples
 
 ``` r
+# \donttest{
 set.seed(42)
 toy_data <- simulateToyData()
 
@@ -166,9 +167,9 @@ saveNetwork(
   verbose = TRUE
 )
 #> List of network objects saved to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork.rds
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork.rds
 #> Network graph plots printed to pdf file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork.pdf
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork.pdf
 #> [1] TRUE
 
 saveNetwork(
@@ -178,22 +179,24 @@ saveNetwork(
   verbose = TRUE
 )
 #> Network details saved to data file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_Details.txt
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_Details.txt
 #> Node metadata saved to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_NodeMetadata.csv
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_NodeMetadata.csv
 #> Cluster metadata saved to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_ClusterMetadata.csv
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_ClusterMetadata.csv
 #> Network igraph saved in edgelist format to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_EdgeList.txt
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_EdgeList.txt
 #> Adjacency matrix saved to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_AdjacencyMatrix.mtx
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_AdjacencyMatrix.mtx
 #> List of network graph plots named 'plots' saved to data file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_Plots.rda
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_Plots.rda
 #> List 'net' saved to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork.rda
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork.rda
 #> Network graph plots printed to pdf file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork.pdf
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork.pdf
 #> Graph layout for plots saved to file:
-#>   /tmp/RtmpUKBeLg/MyRepSeqNetwork_GraphLayout.txt
+#>   /tmp/RtmpVnORlg/MyRepSeqNetwork_GraphLayout.txt
 #> [1] TRUE
+
+# }
 ```

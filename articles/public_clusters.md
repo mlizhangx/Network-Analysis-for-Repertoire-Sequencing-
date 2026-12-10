@@ -135,12 +135,12 @@ input_files <- file.path(dir_input_samples,
                          paste0("Sample", 1:samples, ".rds")
 )
 head(input_files)
-#> [1] "/tmp/Rtmp87yUrF/input_samples/Sample1.rds"
-#> [2] "/tmp/Rtmp87yUrF/input_samples/Sample2.rds"
-#> [3] "/tmp/Rtmp87yUrF/input_samples/Sample3.rds"
-#> [4] "/tmp/Rtmp87yUrF/input_samples/Sample4.rds"
-#> [5] "/tmp/Rtmp87yUrF/input_samples/Sample5.rds"
-#> [6] "/tmp/Rtmp87yUrF/input_samples/Sample6.rds"
+#> [1] "/tmp/RtmpO0Ipoh/input_samples/Sample1.rds"
+#> [2] "/tmp/RtmpO0Ipoh/input_samples/Sample2.rds"
+#> [3] "/tmp/RtmpO0Ipoh/input_samples/Sample3.rds"
+#> [4] "/tmp/RtmpO0Ipoh/input_samples/Sample4.rds"
+#> [5] "/tmp/RtmpO0Ipoh/input_samples/Sample5.rds"
+#> [6] "/tmp/RtmpO0Ipoh/input_samples/Sample6.rds"
 ```
 
 #####  File Format of Sample Data
