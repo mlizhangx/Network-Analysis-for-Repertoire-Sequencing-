@@ -167,9 +167,9 @@ saveNetwork(
   verbose = TRUE
 )
 #> List of network objects saved to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork.rds
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork.rds
 #> Network graph plots printed to pdf file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork.pdf
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork.pdf
 #> [1] TRUE
 
 saveNetwork(
@@ -179,23 +179,23 @@ saveNetwork(
   verbose = TRUE
 )
 #> Network details saved to data file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_Details.txt
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_Details.txt
 #> Node metadata saved to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_NodeMetadata.csv
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_NodeMetadata.csv
 #> Cluster metadata saved to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_ClusterMetadata.csv
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_ClusterMetadata.csv
 #> Network igraph saved in edgelist format to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_EdgeList.txt
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_EdgeList.txt
 #> Adjacency matrix saved to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_AdjacencyMatrix.mtx
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_AdjacencyMatrix.mtx
 #> List of network graph plots named 'plots' saved to data file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_Plots.rda
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_Plots.rda
 #> List 'net' saved to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork.rda
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork.rda
 #> Network graph plots printed to pdf file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork.pdf
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork.pdf
 #> Graph layout for plots saved to file:
-#>   /tmp/RtmpLq0x28/MyRepSeqNetwork_GraphLayout.txt
+#>   /tmp/RtmpSgk2Wg/MyRepSeqNetwork_GraphLayout.txt
 #> [1] TRUE
 
 # }
