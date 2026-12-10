@@ -1,5 +1,25 @@
 # Changelog
 
+## NAIR 1.0.5
+
+### Minor Changes and Bug Fixes
+
+- [`buildRepSeqNetwork()`](https://mlizhangx.github.io/Network-Analysis-for-Repertoire-Sequencing-/reference/buildRepSeqNetwork.md)
+  and
+  [`filterInputData()`](https://mlizhangx.github.io/Network-Analysis-for-Repertoire-Sequencing-/reference/filterInputData.md)
+  drop observations with missing count values (with a warning) when
+  count data is provided.
+- Updated calls to deprecated functions from the `igraph` package:
+  - [`igraph::as.undirected()`](https://r.igraph.org/reference/as.undirected.html)
+    replaced by
+    [`igraph::as_undirected()`](https://r.igraph.org/reference/as_directed.html)
+  - [`igraph::authority_score()`](https://r.igraph.org/reference/hub_score.html)
+    replaced by
+    [`igraph::hits_scores()`](https://r.igraph.org/reference/hits_scores.html)
+- Instances of the `lifecycle-deprecated` button image displayed in
+  documentation files when viewed in html format have had their width
+  fixed.
+
 ## NAIR 1.0.4
 
 CRAN release: 2024-03-02

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">NAIR</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.4.9004</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.5</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -44,6 +44,23 @@
       <small>Source: <a href="https://github.com/mlizhangx/Network-Analysis-for-Repertoire-Sequencing-/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.0.5" id="nair-105">NAIR 1.0.5<a class="anchor" aria-label="anchor" href="#nair-105"></a></h2>
+<div class="section level3">
+<h3 id="minor-changes-and-bug-fixes-1-0-5">Minor Changes and Bug Fixes<a class="anchor" aria-label="anchor" href="#minor-changes-and-bug-fixes-1-0-5"></a></h3>
+<ul><li>
+<code><a href="../reference/buildRepSeqNetwork.html">buildRepSeqNetwork()</a></code> and <code><a href="../reference/filterInputData.html">filterInputData()</a></code> drop observations with missing count values (with a warning) when count data is provided.</li>
+<li>Updated calls to deprecated functions from the <code>igraph</code> package:
+<ul><li>
+<code><a href="https://r.igraph.org/reference/as.undirected.html" class="external-link">igraph::as.undirected()</a></code> replaced by <code><a href="https://r.igraph.org/reference/as_directed.html" class="external-link">igraph::as_undirected()</a></code>
+</li>
+<li>
+<code><a href="https://r.igraph.org/reference/hub_score.html" class="external-link">igraph::authority_score()</a></code> replaced by <code><a href="https://r.igraph.org/reference/hits_scores.html" class="external-link">igraph::hits_scores()</a></code>
+</li>
+</ul></li>
+<li>Instances of the <code>lifecycle-deprecated</code> button image displayed in documentation files when viewed in html format have had their width fixed.</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.0.4" id="nair-104">NAIR 1.0.4<a class="anchor" aria-label="anchor" href="#nair-104"></a></h2><p class="text-muted">CRAN release: 2024-03-02</p>
 <div class="section level3">
